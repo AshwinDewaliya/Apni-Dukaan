@@ -1,0 +1,6 @@
+INSERT INTO products (name, desc, brand, price, category, release_date, available, quantity) VALUES
+                                                                                                 ('Honda City', 'Compact sedan with comfortable ride and good fuel efficiency', 'Honda', 1200000.00, 'Sedan', '2023-08-15', true, 5),
+                                                                                                 ('Maruti Swift', 'Popular hatchback, economical and easy to maintain', 'Maruti', 650000.00, 'Hatchback', '2024-02-10', true, 8),
+                                                                                                 ('Hyundai Creta', 'Compact SUV with modern features and spacious interior', 'Hyundai', 1350000.00, 'SUV', '2023-11-05', true, 4),
+                                                                                                 ('Toyota Innova', 'Reliable MPV, great for families and long trips', 'Toyota', 2300000.00, 'MPV', '2022-06-20', true, 2),
+                                                                                                 ('Kia Seltos', 'Feature-rich compact SUV with strong performance', 'Kia', 1450000.00, 'SUV', '2024-01-18', true, 3);
